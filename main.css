@@ -1,0 +1,514 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 100%;
+  font-family: sans-serif;
+}
+.tepa {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin: 2rem;
+  flex-wrap: wrap;
+}
+nav {
+  color: #fff;
+  background: url("Bg.png") no-repeat center/cover;
+  padding-top: 2rem;
+}
+a {
+  text-decoration: none;
+  color: #fff;
+}
+.butn button {
+  width: 154px;
+  height: 49px;
+  border-radius: 40px;
+  padding-top: 12px;
+  padding-right: 32px;
+  padding-bottom: 12px;
+  padding-left: 32px;
+  background: #b85c38;
+  color: #fff;
+}
+.navimg {
+  background-color: #b85c38;
+  border-radius: 50%;
+  padding: 30px;
+  margin-bottom: 10rem;
+}
+.butn1 {
+  width: 146px;
+  height: 63px;
+  border-radius: 40px;
+  padding-top: 12px;
+  padding-right: 32px;
+  padding-bottom: 12px;
+  padding-left: 32px;
+  background: #b85c38;
+  color: #fff;
+}
+.butn2 {
+  width: 146px;
+  height: 63px;
+  border-radius: 40px;
+  padding-top: 18px;
+  padding-right: 32px;
+  padding-bottom: 18px;
+  padding-left: 32px;
+  border-width: 2px;
+  border: 2px solid #ffffff;
+  background: none;
+  color: #fff;
+  margin-bottom: 16rem;
+}
+
+.center {
+  margin: 10rem;
+  place-items: center;
+  text-align: center;
+}
+.center h1 {
+  margin: 2rem;
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 72px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+.center p {
+  margin-bottom: 6rem;
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+h2 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+p {
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #bdbdbd;
+  margin-bottom: 9rem;
+}
+.card h3 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #b85c38;
+  margin-bottom: 2rem;
+}
+.card p {
+  margin-bottom: 2rem;
+}
+.card img {
+  width: 48.00001907348633px;
+  height: 48px;
+  margin-bottom: 2rem;
+}
+.cards {
+  text-align: center;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+}
+.second {
+  display: flex;
+}
+.text {
+  background: url("Subtract.png") no-repeat center/cover;
+  position: absolute;
+  left: 650px;
+  width: 869.0009765625px;
+  height: 600px;
+  text-align: center;
+}
+.text h3 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #5c3d2e;
+  margin-top: 8rem;
+}
+.text p {
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #5c3d2e;
+  margin-top: 2rem;
+}
+.text span {
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #2d2424;
+}
+.kici {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 6rem;
+}
+.kardlar {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 3rem;
+  margin: 4rem;
+}
+.kards {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.kards .matn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.kards h4 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.kards p {
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  margin: 0;
+  padding: 0;
+}
+.kards a {
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #b85c38;
+}
+
+.blog {
+  padding: 60px 20px;
+  margin-top: 4rem;
+}
+button {
+  border: none;
+}
+.blog-ichida {
+  max-width: 1150px;
+  margin: auto;
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.chap-qism {
+  flex: 1;
+  max-width: 420px;
+}
+
+.sarlavha {
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #333333;
+  text-align-last: left;
+}
+
+.malumot {
+  color: #bdbdbd;
+  text-align-last: left;
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.butn3 {
+  width: 154px;
+  height: 49px;
+  border-radius: 40px;
+  padding-top: 12px;
+  padding-right: 32px;
+  padding-bottom: 12px;
+  padding-left: 32px;
+  background: #b85c38;
+  color: #fff;
+}
+
+/* kartalar */
+.kartalar {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.kart {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  width: 260px;
+  padding: 16px;
+}
+
+.rasm-joyi {
+  background: #e9eef0;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  background-size: cover;
+  background-position: center;
+}
+
+.kart-sarlavha {
+  text-align-last: left;
+  font-size: 16px;
+  margin-bottom: 8px;
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #333333;
+}
+
+.kart-tekst {
+  text-align-last: left;
+  color: #777;
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+.oqish {
+  color: #d36a3c;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* FIKRLAR */
+.fikrlar {
+  background: #fff;
+  padding: 50px 20px;
+  background: url("./Bg (2).png") no-repeat center/cover;
+
+  width: 100%;
+}
+
+.fikr-container {
+  max-width: 1150px;
+  margin: auto;
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+}
+
+.fikr {
+  flex: 1;
+  text-align: center;
+}
+
+.avatar {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: #ffd9b3;
+  margin: 0 auto 14px;
+}
+
+.fikr-matn {
+  font-size: 14px;
+  color: #333333;
+  margin-bottom: 14px;
+  padding: 0 12px;
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.ism {
+  font-weight: 700;
+  font-size: 13px;
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #333333;
+}
+
+.lavozim {
+  display: block;
+  font-weight: 400;
+  color: #777;
+  font-size: 12px;
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #333333;
+}
+
+/* FOOTER */
+.oy {
+  background: url("bg (3).png") no-repeat top center;
+  background-size: cover;
+  color: #fff;
+  padding-top: 60px;
+  width: 100%;
+}
+
+.oy-ichida {
+  max-width: 1150px;
+  margin: auto;
+  padding: 40px 20px 60px;
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.oy-chap,
+.oy-markaz,
+.oy-ong {
+  flex: 1;
+  text-align-last: left;
+  gap: 2rem;
+}
+.oy-markaz h5 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.oy-ong h5 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.blur p {
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.blur {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 42px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  flex-wrap: nowrap;
+}
+.brend {
+  font-size: 20px;
+  margin-bottom: 14px;
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.manzil,
+.tel {
+  color: #ccc;
+  font-size: 13px;
+  margin-bottom: 8px;
+  font-family: Nunito;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.linklar {
+  list-style: none;
+  font-family: Nunito;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 200%;
+  letter-spacing: 0%;
+}
+
+.linklar a {
+  color: #ddd;
+  text-decoration: none;
+  display: block;
+  padding: 6px 0;
+}
+
+.oy-tekst {
+  padding: 18px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  color: #ddd;
+}
+
+.forma {
+  display: flex;
+  gap: 8px;
+}
+
+.forma input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.forma button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #d36a3c;
+  color: #fff;
+  font-weight: 600;
+}
+
+.pastki-qism {
+  text-align: center;
+  padding: 14px 0;
+  font-size: 13px;
+  color: #b9b2b2;
+}
